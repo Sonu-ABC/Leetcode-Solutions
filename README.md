@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0132-palindrome-partitioning-ii](https://github.com/Sonu-ABC/Leetcode-Solutions/tree/main/LeetCode/Hard/0132-palindrome-partitioning-ii/) | Hard |
 | [0741-cherry-pickup](https://github.com/Sonu-ABC/Leetcode-Solutions/tree/main/LeetCode/Hard/0741-cherry-pickup/) | Hard |
 | [0773-sliding-puzzle](https://github.com/Sonu-ABC/Leetcode-Solutions/tree/master/0773-sliding-puzzle) |
 | [0834-sum-of-distances-in-tree](https://github.com/Sonu-ABC/Leetcode-Solutions/tree/master/0834-sum-of-distances-in-tree) |
@@ -97,4 +98,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0773-sliding-puzzle](https://github.com/Sonu-ABC/Leetcode-Solutions/tree/master/0773-sliding-puzzle) |
+## String
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0132-palindrome-partitioning-ii](https://github.com/Sonu-ABC/Leetcode-Solutions/tree/main/LeetCode/Hard/0132-palindrome-partitioning-ii/) | Hard |
 <!---LeetCode Topics End-->
