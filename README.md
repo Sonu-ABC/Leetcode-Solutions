@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2289-steps-to-make-array-non-decreasing](https://github.com/Sonu-ABC/Leetcode-Solutions/tree/master/2289-steps-to-make-array-non-decreasing) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/Sonu-ABC/Leetcode-Solutions/tree/main/LeetCode/Easy/2535-difference-between-element-sum-and-digit-sum-of-an-array/) | Easy |
 | [2798-number-of-employees-who-met-the-target](https://github.com/Sonu-ABC/Leetcode-Solutions/tree/main/LeetCode/Easy/2798-number-of-employees-who-met-the-target/) | Easy |
+| [3024-type-of-triangle](https://github.com/Sonu-ABC/Leetcode-Solutions/tree/main/LeetCode/Easy/3024-type-of-triangle/) | Easy |
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -39,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- | ------- |
 | [1486-xor-operation-in-an-array](https://github.com/Sonu-ABC/Leetcode-Solutions/tree/master/1486-xor-operation-in-an-array) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/Sonu-ABC/Leetcode-Solutions/tree/main/LeetCode/Easy/2535-difference-between-element-sum-and-digit-sum-of-an-array/) | Easy |
+| [3024-type-of-triangle](https://github.com/Sonu-ABC/Leetcode-Solutions/tree/main/LeetCode/Easy/3024-type-of-triangle/) | Easy |
 ## Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -102,4 +104,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0132-palindrome-partitioning-ii](https://github.com/Sonu-ABC/Leetcode-Solutions/tree/main/LeetCode/Hard/0132-palindrome-partitioning-ii/) | Hard |
+## Sorting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3024-type-of-triangle](https://github.com/Sonu-ABC/Leetcode-Solutions/tree/main/LeetCode/Easy/3024-type-of-triangle/) | Easy |
+## Polygons
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3024-type-of-triangle](https://github.com/Sonu-ABC/Leetcode-Solutions/tree/main/LeetCode/Easy/3024-type-of-triangle/) | Easy |
 <!---LeetCode Topics End-->
